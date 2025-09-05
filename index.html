@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Basudev">
+    <title>Natures Platter - Basudev</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+    <style>
+    * {
+        box-sizing: border-box;
+        font-family: "Sora";
+    }
+    </style>
+</head>
+<body class=" ">
+    <!-- header section starts here -->
+	<div class="min-h-screen bg-[linear-gradient(180deg,_#ffffff,_#efebe3)] ">
+        <div class="flex justify-between items-center w-[80%] mx-auto py-6">
+            <div class="cursor-pointer">
+                <img class="hidden md:block" src="assets/logo-green.png " alt="green-logo">
+                <img class="block md:hidden" src="assets/logo-white.png " alt="white-logo">
+            </div>
+        <div class="hidden md:block text-lg">  <!--text size sm dawa aca ami lg use korci karon text size coto lagtacilo -->
+            <a class="mr-20" href="">Product</a>
+            <a class="mr-20" href="">Services</a>
+            <a href="">Contact us</a>
+        </div>
+        <div class=" flex justify-between items-center text-lg ">  
+            <div class=" text-lg mr-8 hidden md:block">
+                <i class="fa-solid fa-magnifying-glass mr-2 cursor-pointer"></i>
+                <i class="fa-solid fa-cart-plus cursor-pointer"></i>
+        </div>
+        <div class="hidden md:block ">
+            <button
+            class="mr-5 border-2 border-[#179800] rounded-sm px-[30px] py-[10px] cursor-pointer transition-all ease duration-100 hover:bg-[#179800]">Login</button>
+            <button
+            class="border-2 border-[#179800] rounded text-white bg-[#179800] px-[30px] py-[10px] cursor-pointer transition-all ease duration-100 hover:bg-[#148700]">Register</button>
+        </div>
+        </div>
+        <div class=" block md:hidden text-4xl">
+        <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+    <!-- header section ends here -->
+
+    <!-- banner section starts here -->
+    <div class="flex flex-col justify-between items-center w-[80%] mx-auto py-6">
+        <div class="text-center ">
+            <h1 class="text-[56px] font-semibold mb-10 ">Freshness <span class="text-[#179800]">You Can <br>
+                Count</span> On, Prices You’ll Love!</h1>
+            <p class="text-[rgba(17,17,17,1)]">Shop your daily essentials at unbeatable prices. From fresh produce to pantry<br> staples, we’ve got you
+                covered every day!</p>
+        </div>
+            <div class=" w-[388px] h-[310px] md:w-[1031px] md:h-[838px]">
+                <img src="assets/hero-img.png" alt="hero">
+            </div>
+        </div>
+    </div>
+    <!-- banner section ends here -->
+
+    <!-- services section starts here -->
+    <div class="w-[80%] mx-auto my-36">
+        <h1 class="text-[36px] text-[#179800] mb-12 text-center md:text-left font-semibold">Services</h1>
+        <div class="grid justify-center md:grid-cols-3 gap-6">
+
+            <div
+                class="border-2 border-[#17980041] max-w-[424px] max-h-[367px] bg-[#EFEBE3] rounded-2xl flex flex-col items-center text-center p-8">
+                <div class="mb-5">
+                    <img src="assets/support.png" alt="support">
+                </div>
+                <div>
+                    <h2 class="mb-5 text-[24px] text-[rgba(17,17,17,1)] font-semibold ">24/7 Services</h2>
+                    <p class="text-[20px]  text-[rgba(17,17,17,0.7)]">Available 24/7 to assist you with orders, queries, and anything you need whenever you
+                    need it.</p>
+                </div>
+            </div>
+
+            <div
+                class="border-2 border-[#17980041] max-w-[424px] max-h-[367px] bg-[#EFEBE3] rounded-2xl flex flex-col items-center text-center p-8">
+                <div class="mb-5">
+                    <img src="assets/fast-delivery.png" alt="support">
+                </div>
+                <div>
+                    <h2 class="mb-5 text-[24px] text-[rgba(17,17,17,1)] font-semibold ">Fast Delivery</h2>
+                    <p class="text-[20px]  text-[rgba(17,17,17,0.7)]">We delivered quickly, straight to your doorstep because we value your time and
+                    freshness.</p>
+                </div>
+            </div>
+
+            <div
+                class="border-2 border-[#17980041] max-w-[424px] max-h-[367px] bg-[#EFEBE3] rounded-2xl flex flex-col items-center text-center p-8">
+                <div class="mb-5">
+                    <img src="assets/healthy-100.png" alt="support">
+                </div>
+                <div>
+                    <h2 class="mb-5 text-[24px] text-[rgba(17,17,17,1)] font-semibold ">Healthy Products</h2>
+                    <p class="text-[20px]  text-[rgba(17,17,17,0.7)]">We ensuring your meals are packed with nutrition and free from harmful
+                    chemicals.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- services section ends here -->
+
+    <!-- popular products section starts here -->
+    <div class="min-w-screen bg-[#EFEBE3] py-36">
+        <div class="w-[80%] mx-auto ">
+            <h1 class="text-[36px] text-[#179800] mb-12 text-center md:text-left font-semibold">Popular Products</h1>
+            <div class="grid justify-center md:grid-cols-4 gap-6">
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-onion.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Onion 1 KG</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-tomato.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Tomato 500 g</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-potato.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Potato 1 KG</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-onion.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Onion 1 KG</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-potato.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Potato 1 KG</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-onion.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Onion 1 KG</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-tomato.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Tomato 500 g</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-potato.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Potato 1 KG</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-tomato.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Tomato 500 g</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-potato.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Potato 1 KG</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-onion.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Onion 1 KG</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+                <div class=" p-4 flex items-center  max-w-[275px] max-h-[118px] bg-white rounded-[10px] ">
+                    <div class=" bg-[#EFEBE3] max-w-[68px] max-h-[68px] rounded-[10px]">
+                        <img src="assets/product-tomato.png" alt="support">
+                    </div>
+                    <div class="mx-4">
+                        <div class="flex items-center ">
+                            <i class="fa-solid fa-star text-[18px] text-[#FFC107] mr-2"></i>
+                            <h3 class="text-">4.5</h3>
+                        </div>
+                        <h2 class="text-[20px]">Tomato 500 g</h2>
+                        <h3 class="text-[16px] ">$39.99</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- popular products section starts here -->
+
+    <!-- popular products with offers section starts here -->
+    <div class=" w-[80%] mx-auto mt-36 mb-[300px] relative z-10">  <!-- font poppins use korta hoba--> <!-- but Sora Font a amar valo lagtaca -->
+        <h1 class="text-[36px] text-[#179800] mb-12 text-center md:text-left font-semibold">Popular Products</h1>
+        <div class="grid grid-cols-1 md:grid-cols-[60%_40%] gap-5">
+            <div class=" max-w-[780px] max-h-[344px] bg-[#115414] rounded-3xl flex justify-between">
+                <div class="p-5 text-center">
+                    <div class="my-4">
+                        <img src="assets/dawat-logo.png" alt="dawat">
+                    </div>
+                    <button
+                        class="my-5 border-2 border-[#179800] rounded-[14px] bg-[#179800] text-white px-[30px] py-[10px] cursor-pointer transition-all ease duration-100 hover:bg-[#148700]">Cook
+                        Exotic Dishes</button>
+                    <h2 class="text-white text-4xl">Up to <span class="font-semibold">30% OFF</span></h2>
+                </div>
+                <div class="pt-5">
+                    <img src="assets/product-dawat.png" alt="product-bag">
+                </div>
+            </div>
+
+            <div class="p-5 md:max-w-[520px] md:max-h-[344px] bg-[#102861] rounded-3xl flex justify-between">
+                <div class=" text-left">
+                    <div class="">
+                        <img src="assets/indiagate-logo.png" alt="dawat">
+                    </div>
+                    <button
+                        class="my-5 border-2 border-[#2A4D97] rounded-[14px] bg-[#2A4D97] text-white px-[30px] py-[10px] cursor-pointer transition-all ease duration-100 hover:bg-[#153a89]">World's No.1 Rice</button>
+                    <h2 class="text-white text-4xl">Up to <span class="font-semibold">50% OFF</span></h2>
+                </div>
+                <div class="">
+                    <img src="assets/product-indiagate.png" alt="product-bag">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- popular products with offers section ends here -->
+    
+    <!-- challenge section starts here -->
+    <div class="w-full relative z-30">
+        <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 w-[80%] md:w-[80%] h-auto md:h-[400px] bg-[#EFEBE3] shadow-2xl rounded-3xl flex flex-col md:flex-row items-center justify-between text-center px-6 md:px-24 py-10 md:py-0 space-y-10 md:space-y-0">
+    
+            <div class="w-full md:w-auto flex justify-center md:justify-start">
+                <img src="assets/fruit-basket.png" alt="fruit-basket" class="max-w-[250px] md:max-w-none" />
+            </div>
+    
+            <div class="text-left w-full md:w-auto">
+                <h2 class="text-2xl md:text-3xl font-semibold text-[#179800] pb-4 md:pb-6">Get Grocery News!</h2>
+                <p class="pb-4 md:pb-6">Exclusive training tips, tricks, product deals and more.</p>
+                <input type="email" placeholder="Enter email.."
+                    class="bg-white text-black rounded max-w-full w-full md:max-w-[427px] h-[42px] px-4 py-2 mb-8" />
+                <div>
+                    <button class="border-2 border-[#179800] rounded-[10px] bg-[#179800] text-white px-[30px] py-[10px] cursor-pointer transition-all ease duration-100 hover:bg-[#148700]">
+                    Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- challenge section ends here -->
+
+    <!-- footer section starts here -->
+    <div class="min-h-screen bg-[#179800] relative z-0">
+        <div
+            class="w-[80%] mx-auto text-white flex  flex-col flex-1 md:flex-row md:items-end justify-end md:justify-between h-[709px] md:h-[658px] pb-[20px] md:pb-[100px] ">
+            <div class="flex flex-col space-y-4">
+                <img src="assets/logo-white.png" alt="Logo" class="w-40 h-auto" />
+                <p class="max-w-xs">
+                    At Nature’s Platter, we deliver fresh, organic vegetables straight from farms to your table — nourishing
+                    your life the natural way.
+                </p>
+            </div>
+    
+            <div class="flex flex-col space-y-3  text-lg">
+                <a href="#">Product</a>
+                <a href="#">Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="flex flex-col space-y-4 items-start md:items-start">
+                <h2 class="font-semibold text-lg">Follow Us</h2>
+                <div class="flex space-x-4 text-4xl">
+                    <a href="https://www.facebook.com/BasudevPaul.Me/" target="_blank" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/basudevpaul.me" target="_blank" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/basudev-paul/" target="_blank" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@BasudevPaul-Me" target="_blank" aria-label="Youtube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- footer section ends here -->
+</body>
+</html>
